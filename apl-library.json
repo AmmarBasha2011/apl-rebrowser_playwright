@@ -1,0 +1,20 @@
+{
+  "name": "rebrowser_playwright",
+  "package": "rebrowser_playwright",
+  "version": "1.0.0",
+  "title": "مكتبة rebrowser_playwright — مكتبة rebrowser_playwright للغة APL للغة APL",
+  "description": "مكتبة rebrowser_playwright للغة APL. كلمات عربية للغة APL تلف حزمة rebrowser_playwright.",
+  "entry": "rebrowser_playwright_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rebrowser_playwright"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rebrowser_playwright"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rebrowser_playwright"
+}
