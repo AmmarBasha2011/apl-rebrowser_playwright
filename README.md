@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة rebrowser_playwright للغة APL
 
 مكتبة rebrowser_playwright للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `rebrowser_playwright`.
